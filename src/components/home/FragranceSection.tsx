@@ -162,7 +162,7 @@ export function FragranceSection() {
                                 <div className="mt-6 space-y-2.5">
                                     {activeGroup.items
                                         .slice(0, 4)
-                                        .map((item, index) => (
+                                        .map((item) => (
                                             <div
                                                 key={item}
                                                 className="flex items-center gap-3"
